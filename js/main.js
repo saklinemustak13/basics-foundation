@@ -66,6 +66,7 @@
   }
   rate.addEventListener('input', draw); days.addEventListener('input', draw);
   const ro = new ResizeObserver(draw); ro.observe(chart);
+  draw();
 
   // Fields
   const F = [
