@@ -1,0 +1,14 @@
+{
+  "name": "basics-foundation",
+  "version": "1.0.0",
+  "description": "Why basics and fundamentals are called the foundation of everything: the building analogy, compounding, basics in every field, how masters treat basics, a self-check and a 30-day plan.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "author": "Md Sakline Mostak",
+  "license": "MIT"
+}
